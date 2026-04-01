@@ -1,0 +1,65 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Inter, sans-serif;
+  background: #282D35;
+  color: white;
+  margin: 0px;
+}
+
+
+header {
+  height: 100px;
+  background-color: #21222A;
+  color: #61DAFB;
+  padding: 50px 50px;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  height: 100%;
+}
+nav > img {
+  width: 60px;
+  margin-right: 7px;
+
+}
+
+nav > span {
+  font-size: 1.4rem;
+  font-weight: 700;
+}
+
+main {
+  padding: 57px 27px;
+  background-image: url("/react.svg");
+  background-repeat: no-repeat;
+  background-position-x: right -146px;
+  background-position-y: center;
+  background-size: 20%;
+}
+
+main > h1 {
+  margin: 0;
+  font-size: 2.4rem;
+}
+
+.facts-list {
+  margin-top: 46px;
+  max-width: 400px;
+}
+
+.facts-list > li{
+  padding-block: 10px;
+  line-height: 19px;
+}
+
+.facts-list > li::marker{
+  color: #61DAFB;
+  font-size: 1.44rem;
+}
+
